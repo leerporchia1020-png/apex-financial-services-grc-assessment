@@ -74,3 +74,25 @@ Recommended improvements include unique employee accounts, organization-wide MFA
 
 ## Project Disclaimer
 Apex Financial Services is fictional. This project is an educational simulation created to demonstrate GRC concepts and practical cybersecurity assessment skills. It is not an actual organizational audit, legal compliance determination, or independent verification of security controls. Risk ratings and remediation timelines are illustrative.
+## Project Screenshots
+### Risk Assessment Overview
+![Risk Assessment Overview](screenshots/01-Risk-Assessment-Overview.png)
+### Risk Register
+![Risk Identification and Scoring](screenshots/02A-Risk-Identification-and-Scoring.png)
+![Risk Controls and Remediation](screenshots/02B-Risk-Controls-and-Remediation.png)
+### Control Assessment
+![Control Assessment](screenshots/03A-Control-Assessment.png)
+![Control Gaps and Recommendation](screenshots/03B-Control-Gaps-and-Recommendations.png)
+### Risk Remediation Plan
+![Risk Remediation Plan](screenshots/04A-Risk-Remediation-Plan.png)
+![Remediation Evidence and Ownership](screenshots/04B-Remediation-Evidence-and-Ownership.png)
+### NIST CSF 2.0 Mapping
+![NIST CSF 2.0 Mapping](screenshots/05A-NIST-CSF-2.0-Mapping.png)
+![NIST CSF Recommendations](screenshots/05B-NIST-CSF-Recommendations.png)
+### Compliance Gap Analysis
+![Compliance Gap Analysis](screenshots/06A-Compliance-Gap-Analysis.png)
+![Gap Remediation Recommendations](screenshots/06B-Gap-Remediation-Recommendations.png)
+### Audit Findings and Recommendations
+![Audit Findings Rows 1-3](screenshots/07A-Audit-Findings-Rows-1-3.png)
+![Audit Findings Rows 4-5](screenshots/07B-Audit-Findings-Rows-4-5.png)
+![Audit Findings Row 6](screenshots/07C-Audit-Findings-Row-6.png)
